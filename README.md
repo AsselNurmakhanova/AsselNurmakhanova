@@ -1,4 +1,7 @@
-<img src="dance.gif" width="300" alt="Cat вance"/>
+<p align="center">
+  <img src="dance.gif" width="300" alt="cat dance"/>
+</p>
+
 
 # Hi, I'm Assel!! 👋
 
